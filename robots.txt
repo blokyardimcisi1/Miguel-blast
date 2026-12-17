@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://miguel-blast.indir.com/sitemap.xml
+Sitemap: https://miguel-blast.com/sitemap.xml

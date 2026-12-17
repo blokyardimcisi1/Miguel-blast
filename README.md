@@ -11,9 +11,9 @@ The static website is published from the `main` branch using GitHub Pages. It in
 - Player comments powered by [Utterances](https://utteranc.es/) and GitHub Issues
 - A five-star rating saved in the visitor's browser
 
-The custom domain is `miguel-blast.indir.com`. Point its DNS to GitHub Pages and enable Pages for this repository before the site can be reached at that address.
+The custom domain is `miguel-blast.com`. Point its DNS to GitHub Pages and enable Pages for this repository before the site can be reached at that address.
 
-To index the published website, verify the domain in Google Search Console and submit `https://miguel-blast.indir.com/sitemap.xml`.
+To index the published website, verify the domain in Google Search Console and submit `https://miguel-blast.com/sitemap.xml`.
 
 ## Local preview
 
